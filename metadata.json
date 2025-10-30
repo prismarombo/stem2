@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Isla de Calor",
+  "description": "Una aplicación web interactiva para simular el efecto de isla de calor urbano. Coloca casas y árboles en la cuadrícula y ajusta los parámetros para observar cómo cambia la distribución del calor.",
+  "requestFramePermissions": []
+}
